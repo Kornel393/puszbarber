@@ -1,4 +1,3 @@
-
 "use client";
 
 import { createContext, useContext, useEffect, useState } from "react";
@@ -65,9 +64,9 @@ export function useRequireAuth(role) {
   useEffect(() => {
     if (ready) {
       if (!user) {
-        router.replace("/login");
+        router.replace("/logowanie");
       } else if (role && user.role !== role) {
-        router.replace("/moje");
+        router.replace("/zgloszenia");
       }
     }
   }, [ready, user, role, router]);

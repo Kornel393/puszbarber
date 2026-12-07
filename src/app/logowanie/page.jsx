@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect } from "react";
@@ -106,7 +105,7 @@ export default function LoginPage() {
 
               <p className="text-center text-sm text-gray-400">
                 Nie masz konta?{" "}
-                <Link href="/register" className="text-white underline">
+                <Link href="/rejestracja" className="text-white underline">
                   Załóż konto
                 </Link>
               </p>
