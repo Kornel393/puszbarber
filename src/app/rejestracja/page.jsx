@@ -97,3 +97,58 @@ export default function RegisterPage() {
 
               <Field>
                 <FieldLabel htmlFor="password">Hasło</FieldLabel>
+                <Input
+                  id="password"
+                  type="password"
+                  autoComplete="new-password"
+                  placeholder="Wpisz hasło"
+                  className="bg-zinc-800 border-zinc-700 text-white"
+                  {...register("password")}
+                />
+                {errors.password && <FieldError errors={[errors.password]} />}
+              </Field>
+
+              <Field>
+                <FieldLabel htmlFor="passwordConfirm">Powtórz hasło</FieldLabel>
+                <Input
+                  id="passwordConfirm"
+                  type="password"
+                  autoComplete="new-password"
+                  placeholder="Powtórz hasło"
+                  className="bg-zinc-800 border-zinc-700 text-white"
+                  {...register("passwordConfirm")}
+                />
+                {errors.passwordConfirm && (
+                  <FieldError errors={[errors.passwordConfirm]} />
+                )}
+              </Field>
+
+              {errors.root && <FieldError errors={[errors.root]} />}
+
+              <Button
+                type="submit"
+                className="w-full bg-white text-black hover:bg-gray-200"
+                disabled={isSubmitting}
+              >
+                {isSubmitting ? "Zakładanie konta..." : "Załóż konto"}
+              </Button>
+
+              <p className="text-center text-sm text-gray-400">
+                Masz już konto?{" "}
+                <Link href="/logowanie" className="text-white underline">
+                  Zaloguj się
+                </Link>
+              </p>
+
+            </FieldGroup>
+          </form>
+        </div>
+
+        <p className="text-center text-xs text-gray-500">
+          System zgłaszania usterek w szkole
+        </p>
+
+      </div>
+    </main>
+  );
+}
