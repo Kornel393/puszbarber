@@ -1,6 +1,6 @@
 
 export const COLLECTIONS = {
-  tickets: "Zgloszenia",
+  tickets: "zgloszenia",
   events: "zdarzenia"
 };
 
@@ -8,7 +8,7 @@ export const F = {
   title: "tytul",
   description: "opis",
   room: "miejsce",
-  category: "Zdarzenie",
+  category: "zdarzenie",
   priority: "priorytet",
   status: "status",
   author: "author",
